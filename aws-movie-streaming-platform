@@ -1,0 +1,12 @@
+AWS Movie streaming platform 
+this project expolres the use of AWS services to build a movie streaming platform that bsupports secure content deliving  and offiline downloafds.
+services used:
+Amazon s3
+amazon cloudfront 
+aws lamda 
+amazon API Gateway
+amazon RDS
+Aws Iam
+Amazon cloudwatch 
+Aythor:
+prudhvi tungala.
